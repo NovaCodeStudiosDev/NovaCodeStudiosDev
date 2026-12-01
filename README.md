@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="logo.jpeg" width="200" alt="NovaCode Studios Logo">
+</div>
 # Hola, soy Sebastián 👋 
 ### Fundador de NovaCode Studios 🚀
 
